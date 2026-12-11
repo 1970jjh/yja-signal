@@ -4,7 +4,8 @@ import { getDatabase, ref, set, get, onValue, update, remove, push } from 'fireb
 
 // Firebase 설정
 const firebaseConfig = {
-  apiKey: "AIzaSyDDln1Ejgl60N7ugW9vHQ-jZi-Ls5RABEg",
+  // 키를 저장소에 직접 적지 않습니다. Vercel 환경변수 VITE_FIREBASE_API_KEY 에 등록하세요.
+  apiKey: (import.meta as any).env.VITE_FIREBASE_API_KEY || '',
   authDomain: "yja-signal.firebaseapp.com",
   databaseURL: "https://yja-signal-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "yja-signal",
